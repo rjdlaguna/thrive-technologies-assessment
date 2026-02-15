@@ -1,0 +1,55 @@
+@font-face {
+    font-family: 'VendSans';
+    src: url('../fonts/VendSans-VariableFont_wght.ttf');
+}
+
+.container-assessment{
+    font-family: 'VendSans',sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.assessment-items-1 ul{
+    list-style: none;
+}
+
+.assessment-items-1{
+    width: 800px;
+}
+
+.list-item {
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.item-header {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.dropdown-symbol {
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: blue;
+}
+
+.item-title {
+  font-weight: bold;
+}
+
+/* CSS classes to control visibility */
+.hidden {
+  display: none; /* Removes the element from the document flow completely */
+}
+
+.visible {
+  display: block;
+  margin-top: 10px;
+  padding-left: 25px; /* Aligns paragraph with the title */
+  color: #555;
+}
